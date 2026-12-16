@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>파도항 타이쿤 | PADO HARBOR</title>
+
+    <!-- https://zooo.kr/pado/-->
+
+    <link rel="stylesheet" href="css/index.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="mark">
+          <svg
+            viewBox="0 0 80 48"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="6"
+            stroke-linecap="round"
+          >
+            <path
+              d="M5 23Q14 14 28 23T52 23T75 23M5 37Q14 28 28 37T52 37T75 37"
+            />
+            <path d="M17 11Q28 0 39 11" stroke="#ffdd66" /></svg
+          >PADO HARBOR
+        </div>
+        <button onclick="document.querySelector('dialog').showModal()">
+          게임 방법
+        </button>
+      </header>
+      <article>
+        <div class="eyebrow">FISHING TYCOON</div>
+        <h1>파도항<br /><em>타이쿤</em></h1>
+        <p>그물을 던져 물고기를 잡고<br />나만의 항구를 키워 보세요.</p>
+        <a href="game.html"
+          >게임 시작<svg
+            viewBox="0 0 36 36"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="3.4"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M5 18H30M19 7l11 11-11 11" /></svg
+        ></a>
+      </article>
+      <footer>
+        <span
+          ><kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> 이동　
+          <kbd>Space</kbd> 그물 회수</span
+        ><span>PC 브라우저에서 바로 플레이</span>
+      </footer>
+    </main>
+    <dialog>
+      <h2>항구 운영 가이드</h2>
+      <ol>
+        <li>
+          바다를 클릭하거나 이동 키로 물고기 떼를 둘러싸세요. 스페이스바로
+          그물을 당깁니다.
+        </li>
+        <li>잡은 물고기를 수조에 넣고 스테이크를 판매대에 옮기세요.</li>
+        <li>매출을 수금해 그물을 늘리고 출하장을 여세요.</li>
+        <li>황금 참치를 잡고 트럭 세 대를 출하해 보세요.</li>
+      </ol>
+      <form method="dialog"><button>닫기</button></form>
+    </dialog>
+  </body>
+</html>
